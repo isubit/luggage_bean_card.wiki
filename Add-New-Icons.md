@@ -2,7 +2,7 @@ Luggage_Bean_Card allows card editors to choose an icon for the card label. The 
 
 ## The Icons
 
-This module is built to use the FontAwesome library (version 4.7.0 https://fontawesome.com/v4.7.0/icons/), and adds icons with `<span class="fa fa-map-marker"></span>`. 
+This module is built to use the FontAwesome library (version 4.7.0 https://fontawesome.com/v4.7.0/icons/), and adds icons with `<span class="fa fa-map-marker"></span>`. The library is included with the Suitcase_Interim theme.
 
 ## Editing the list of available icons
 
